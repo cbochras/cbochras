@@ -31,8 +31,8 @@ I build reliable systems and automate the boring stuff. Currently focused on inf
 
 ## 📜 Certifications
 
-- 🏅 Project Management Professional (PMP) — PMI, 2025
-- ☁️ AWS Certified Cloud Practitioner — 2025
+- 🏅 Project Management Professional (PMP) — PMI, 2026
+- ☁️ AWS Certified Cloud Practitioner — 2026
 - ☁️ AWS Well-Architected Proficient — 2025
 - 🔧 AZ-104: Azure Administrator — Microsoft, 2023
 - 🌐 CompTIA Network+ — 2022
